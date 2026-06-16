@@ -189,25 +189,13 @@ real-estate-dashboard/
 
 ---
 
-## 🤝 Contributing
+## 🤝 Connect With Me
 
-Contributions are welcome! To contribute:
+<div align="center">
 
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/your-feature-name`
-3. Commit your changes: `git commit -m "Add: your feature description"`
-4. Push to the branch: `git push origin feature/your-feature-name`
-5. Open a Pull Request
+If you found this project useful or interesting, feel free to reach out or collaborate!
 
-Please ensure any new visuals or data transformations are documented clearly.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rphan6151)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kumarrohan71116@gmail.com)
 
 ---
----
-
-## 📬 Contact
-
-For questions or feedback, feel free to open an [issue](https://github.com/rohan44455/real-estate-dashboard/issues) or reach out via GitHub.
-
----
-
-*Built with ❤️ using Power BI | Data covers 2021–2025 across 8 U.S. cities*
