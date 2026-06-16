@@ -43,6 +43,8 @@ High-level market summary across all cities and years.
 | Average Price | $1.25M |
 | Average Days on Market (DOM) | 89.57 |
 
+![Overview](OVERVIEW.png)
+
 **Visuals included:**
 - Sales Volume by City (horizontal bar chart)
 - Property Type Breakdown (donut chart — 7 types)
@@ -61,6 +63,8 @@ Deep-dive into agent-level commission and market efficiency.
 | Avg Price Per Square Foot | $501.57 |
 | Sale-to-Asking Ratio (SAR%) | 96.25% |
 
+![Agent & Market Performance](Agent%20%26%20Market%20Performance.png)
+
 **Visuals included:**
 - Total Sales & Commission % by Year (dual-axis line + bar chart)
 - Average DOM by City (heat-map matrix — Chicago highest at 95.12)
@@ -72,6 +76,8 @@ Deep-dive into agent-level commission and market efficiency.
 
 ### 3. 📈 Price & Trend Analysis
 Historical pricing trends across property types, renovation status, and market tiers.
+
+![Price & Trend Analysis](Price%20%26%20Trend%20Analysis.png)
 
 **Visuals included:**
 - Sales Volume by Year (line chart — peak in 2024 at ~$35M)
@@ -176,18 +182,6 @@ real-estate-dashboard/
 │
 └── README.md                         # Project documentation
 ```
-## 📸 Screenshots
-
-### Overview
-![Overview](OVERVIEW.png)
-
-### Agent & Market Performance
-![Agent & Market Performance](Agent%20%26%20Market%20Performance.png)
-
-### Price & Trend Analysis
-![Price & Trend Analysis](Price%20%26%20Trend%20Analysis.png)
-
----
 
 ## 🤝 Connect With Me
 
