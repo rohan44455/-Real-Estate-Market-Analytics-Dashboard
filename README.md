@@ -179,13 +179,13 @@ real-estate-dashboard/
 ## 📸 Screenshots
 
 ### Overview
-![Overview](screenshots/OVERVIEW.png)
+![Overview](OVERVIEW.png)
 
 ### Agent & Market Performance
-![Agent & Market Performance](screenshots/Agent_Market_Performance.png)
+![Agent & Market Performance](Agent%20%26%20Market%20Performance.png)
 
 ### Price & Trend Analysis
-![Price & Trend Analysis](screenshots/Price_Trend_Analysis.png)
+![Price & Trend Analysis](Price%20%26%20Trend%20Analysis.png)
 
 ---
 
